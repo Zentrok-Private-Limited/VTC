@@ -63,7 +63,7 @@ export const DESCRIPTIVE_DATA = [
 
     /* OVERVIEW */
     description1:
-      'VTC® Clay Desiccant is an environmentally responsible moisture control solution made from high-quality natural clay minerals. Designed with sustainability in mind, it is packed in durable, biodegradable packaging material that ensures effective protection while reducing environmental impact.',
+      'VIMS® Clay Desiccant is an environmentally responsible moisture control solution made from high-quality natural clay minerals. Designed with sustainability in mind, it is packed in durable, biodegradable packaging material that ensures effective protection while reducing environmental impact.',
 
     description2:
       'This clay desiccant demonstrates excellent moisture adsorption properties and responds efficiently to changes in ambient humidity. It is widely used across industries such as food packaging, pharmaceuticals, medical devices, electronics, and general industrial storage.',
@@ -145,7 +145,7 @@ export const DESCRIPTIVE_DATA = [
     images: ['/SG.png', '/SG.png', '/SG.png'],
 
     description1:
-      'VTC® Silica Gel Round Beads Desiccants are manufactured from high-purity amorphous silica and are designed to provide superior moisture protection in sealed packaging environments.',
+      'VIMS DESICCANTS® Silica Gel Round Beads Desiccants are manufactured from high-purity amorphous silica and are designed to provide superior moisture protection in sealed packaging environments.',
 
     description2:
       'These round bead desiccants offer high adsorption capacity, excellent thermal stability, and are widely used across electronics, pharmaceuticals, food packaging, and industrial storage.',
@@ -196,7 +196,7 @@ export const DESCRIPTIVE_DATA = [
     images: ['/sgg.png', '/sgg.png', '/sgg.png'],
 
     description1:
-      'VTC® Silica Gel Granules Desiccants are produced from high-purity amorphous silica and engineered to deliver efficient moisture control across a wide range of packaging and storage environments.',
+      'VIMS DESICCANTS® Silica Gel Granules Desiccants are produced from high-purity amorphous silica and engineered to deliver efficient moisture control across a wide range of packaging and storage environments.',
 
     description2:
       'These silica gel granules offer excellent thermal stability and high adsorption capacity, making them ideal for demanding applications in electronics, pharmaceuticals, food packaging, and industrial storage.',
@@ -249,7 +249,7 @@ export const DESCRIPTIVE_DATA = [
     images: ['/ms1.png', '/ms2.png', '/ms2g.png'],
 
     description1:
-      'VTC® Molecular Sieve Desiccants are premium synthetic aluminosilicate materials engineered for highly selective moisture adsorption, even at extremely low humidity levels.',
+      'VIMS DESICCANTS® Molecular Sieve Desiccants are premium synthetic aluminosilicate materials engineered for highly selective moisture adsorption, even at extremely low humidity levels.',
 
     description2:
       'They deliver superior drying performance compared to conventional silica gel and clay desiccants and are widely used in pharmaceuticals, electronics, diagnostics, medical devices, and industrial packaging applications.',
@@ -497,7 +497,7 @@ export const DESCRIPTIVE_DATA = [
     images: ['/vtc5g.png', '/vtc2g.png', '/vtc5g.png'],
 
     description1:
-      'VTC desiccants are manufactured using high-purity calcium chloride combined with a specially developed natural organic gelling agent. Calcium chloride is a highly hygroscopic material capable of attracting and binding large amounts of moisture from the surrounding air. Under controlled conditions of 95% relative humidity at 35°C over a period of 30 days, VTC desiccants demonstrate an exceptional moisture absorption capacity of over 300% of their net dry weight, making them highly effective in extreme humidity environments such as sea freight and long-distance transportation.',
+      'VIMS DESICCANTS PVT. LTD. desiccants are manufactured using high-purity calcium chloride combined with a specially developed natural organic gelling agent. Calcium chloride is a highly hygroscopic material capable of attracting and binding large amounts of moisture from the surrounding air. Under controlled conditions of 95% relative humidity at 35°C over a period of 30 days, VIMS desiccants demonstrate an exceptional moisture absorption capacity of over 300% of their net dry weight, making them highly effective in extreme humidity environments such as sea freight and long-distance transportation.',
 
     description2:
       'As moisture is absorbed, the calcium chloride reacts with the organic gelling agent and converts the absorbed moisture into a stable, leak-free gel through an irreversible reaction. This process securely locks in the moisture and completely eliminates the risk of liquid leakage, ensuring safe, reliable, and long-lasting moisture protection for cargo, packaging, and moisture-sensitive products throughout storage and transit.',
@@ -702,7 +702,7 @@ export const DESCRIPTIVE_DATA = [
         slug: '10g-cacl2',
         name: '10g Calcium Chloride Desiccant',
         gram: '10g',
-        images: ['/calcuim3 .png'],
+        images: ['/calcuim3.png'],
       },
     ],
   },

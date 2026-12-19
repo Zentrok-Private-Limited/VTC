@@ -13,7 +13,7 @@ export const CONTAINER_DATA = [
     images: ['/silica250g.png', '/silica1.png', '/silica500.png'],
 
     description1:
-      'VTC desiccants are manufactured using high-purity calcium chloride combined with a specially developed natural organic gelling agent. Calcium chloride is a highly hygroscopic material capable of attracting and binding large amounts of moisture.',
+      'VIMS desiccants are manufactured using high-purity calcium chloride combined with a specially developed natural organic gelling agent. Calcium chloride is a highly hygroscopic material capable of attracting and binding large amounts of moisture.',
 
     description2:
       'As moisture is absorbed, the calcium chloride reacts with the organic gelling agent and converts the absorbed moisture into a stable, leak-free gel, eliminating the risk of leakage.',
@@ -63,7 +63,7 @@ export const CONTAINER_DATA = [
     images: ['/cb.png'],
 
     description1:
-      'VTC heavy-duty container desiccants are designed for extreme humidity conditions and long sea routes where moisture protection is critical.',
+      'VIMS DESICCANTS PVT. LTD. heavy-duty container desiccants are designed for extreme humidity conditions and long sea routes where moisture protection is critical.',
 
     description2:
       'They convert absorbed moisture into a stable gel, ensuring zero leakage and maximum cargo safety during transit.',
@@ -97,7 +97,7 @@ export const CONTAINER_DATA = [
     images: ['/sq1000g.png', '/tp1200g.png', '/db1000g.png'],
 
     description1:
-      'VTC special container desiccants are space-optimized solutions designed for flexible placement inside containers.',
+      'VIMS DESICCANTS PVT. LTD. special container desiccants are space-optimized solutions designed for flexible placement inside containers.',
 
     description2:
       'They are ideal for narrow gaps, overhead container roofs, and flat cargo surfaces where standard desiccants cannot be installed easily.',
